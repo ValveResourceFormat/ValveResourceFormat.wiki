@@ -9,7 +9,7 @@ Note: This documentation is made for header version: **12**
 |HeaderVersion|UInt16|Header Version of ValveResourceFormat (currently **12**)|
 |Version|UInt16|Version of the Data Format (?)|
 |BlockOffset|UInt32|The offset of the BlockManifest from the header (usually 8)|
-|BlockCount|UInt32|How many [Block Manifest Entries](##Block-Manifest-Entry) are in this file|
+|BlockCount|UInt32|How many [Block Manifest Entries](#block-manifest-entry) are in this file|
 
 When reading the file, after reading the header, you would skip forward `BlockOffset - 8` bytes then start reading the BlockManifest
 
