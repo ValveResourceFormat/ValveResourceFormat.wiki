@@ -26,7 +26,8 @@ This block comes in three parts:
 ####RERL Format
 |Name|Datatype|Description|
 |----|--------|-----------|
-|Unknown|UInt32|Always 8...|
+|Reference Point `A`|------|The point that the offset is relative to.|
+|RERL Offset|UInt32|The location of the RERL Manifest relative to `A`|
 |DepCount|UInt32|How many entries in the RERL Manifest are there|
 
 You then Read `DepCount` amount of RERL Manifest Entry
@@ -72,7 +73,7 @@ Or Move Forward to `F + Enum Offset` and begin reading the Enum DB
 |Reference Point `C`|------|The point that the offset is relative to.|
 |Fields Offset|UInt32|Where the fields DB is for this struct relative to `C` is.|
 |Fields Count|UInt32|The amount of fields we are expected to find in that DB|
-|Struct Flags|SByte|(?)|
+|Struct Flags|UInt8|(?)|
 |Unknown|3 Bytes|(?)|
 #####Struct Fields Entry
 |Name|Datatype|Description|
@@ -89,7 +90,7 @@ Or Move Forward to `F + Enum Offset` and begin reading the Enum DB
 #####IndirectionEntry
 |Name|Datatype|Description|
 |----|--------|-----------|
-|Entry|SByte|(?)|
+|Entry|UInt8|(?)|
 ####Enums Format
 |Name|Datatype|Description|
 |----|--------|-----------|
