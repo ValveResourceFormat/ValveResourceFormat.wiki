@@ -19,9 +19,4 @@ You then Read `DepCount` amount of RERL Manifest Entry
 |Name|Datatype|Description|
 |----|--------|-----------|
 |m_nId|UInt64|The ID of the RERL entry|
-|Offset|UInt64|Location of the UTF-8 Null Terminated String in the file relative to here|
-
-### RERL Entry
-|Name|Datatype|Description|
-|----|--------|-----------|
-|m_pResourceName|UTF-8|The name of the external dependancy|
+|Offset to m_pResourceName|UInt64|Location of the UTF-8 Null Terminated String in the file relative to here. The name of the external dependancy|
