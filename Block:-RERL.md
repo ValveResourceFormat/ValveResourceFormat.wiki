@@ -10,8 +10,8 @@ This block comes in three parts:
 |Name|Datatype|Description|
 |----|--------|-----------|
 |Reference Point `A`|------|The point that the offset is relative to.|
-|RERL Offset|UInt32|The location of the RERL Manifest relative to `A`|
-|m_resourceRefInfoList.length|UInt32|How many entries in the RERL Manifest are there|
+|m_resourceRefInfoList Offset|UInt32|The location of the RERL Manifest relative to `A`|
+|m_resourceRefInfoList Count|UInt32|How many entries in the RERL Manifest are there|
 
 You then Read `DepCount` amount of RERL Manifest Entry
 
@@ -19,4 +19,5 @@ You then Read `DepCount` amount of RERL Manifest Entry
 |Name|Datatype|Description|
 |----|--------|-----------|
 |m_nId|UInt64|The ID of the RERL entry|
-|Offset to m_pResourceName|UInt64|Location of the UTF-8 Null Terminated String in the file relative to here. The name of the external dependancy|
+|Reference Point `B`|------|The point that the offset is relative to.|
+|m_pResourceName Offset|UInt64|Location of the UTF-8 Null Terminated String in the file relative to `b`. The name of the external dependancy|
