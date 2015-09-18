@@ -6,7 +6,8 @@ Note: This documentation is made for header version: **12**
 |FileSize|UInt32|Length of the file (not always actually matching up with real file)|
 |HeaderVersion|UInt16|Header Version of ValveResourceFormat (currently **12**)|
 |Version|UInt16|Version of the Data Format (?)|
-|BlockOffset|UInt32|The offset of the BlockManifest from the header (usually 8)|
+|Reference Point `A`|------|The point that the offset is relative to.|
+|BlockOffset|UInt32|The offset of the BlockManifest relative to `A`|
 |BlockCount|UInt32|How many [Block Manifest Entries](#block-manifest-entry) are in this file|
 
 ##Block Manifest Entry
