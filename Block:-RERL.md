@@ -11,17 +11,17 @@ This block comes in three parts:
 |----|--------|-----------|
 |Reference Point `A`|------|The point that the offset is relative to.|
 |RERL Offset|UInt32|The location of the RERL Manifest relative to `A`|
-|DepCount|UInt32|How many entries in the RERL Manifest are there|
+|m_resourceRefInfoList.length|UInt32|How many entries in the RERL Manifest are there|
 
 You then Read `DepCount` amount of RERL Manifest Entry
 
 ### RERL Manifest Entry
 |Name|Datatype|Description|
 |----|--------|-----------|
-|ID|UInt64|The ID of the RERL entry|
+|m_nId|UInt64|The ID of the RERL entry|
 |Offset|UInt64|Location of the UTF-8 Null Terminated String in the file relative to here|
 
 ### RERL Entry
 |Name|Datatype|Description|
 |----|--------|-----------|
-|Name|UTF-8|The name of the external dependancy|
+|m_pResourceName|UTF-8|The name of the external dependancy|
