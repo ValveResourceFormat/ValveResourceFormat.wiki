@@ -12,6 +12,6 @@ Note: This documentation is made for header version: **12**
 ##Block Manifest Entry
 |Name|Datatype|Description|
 |----|--------|-----------|
-|BlockID|4 Byte String|The ID of the block type, [A list can be found here](link-to-blocks)|
+|BlockID|4 Byte String|The ID of the block type, The list of them is on the sidebar under Blocks|
 |BlockOffset|UInt32|How far away is the block from this entry (is relative to its location in the manifest)|
 |BlockSize|UInt32|How large is the block|
