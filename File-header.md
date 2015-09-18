@@ -1,5 +1,3 @@
-#Main Docs
-
 Note: This documentation is made for header version: **12**
 
 ##Header Format
