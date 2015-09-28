@@ -5,11 +5,11 @@
 
 **Blocks**
 
-* [[REDI|Block: REDI]]
-* [[RERL|Block: RERL]]
-* [[NTRO|Block: NTRO]]
-* [[DATA|Block: DATA]]
-* [[VBIB|Block: VBIB]]
+* [[REDI|REDI Block]]
+* [[RERL|RERL Block]]
+* [[NTRO|NTRO Block]]
+* [[DATA|DATA Block]]
+* [[VBIB|VBIB Block]]
 
 ----
 
