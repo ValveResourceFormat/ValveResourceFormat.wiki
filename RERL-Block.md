@@ -1,5 +1,6 @@
 # Resource External Reference List
-The RERL (Resource Extenral Reference List) Block is used to inform whatever is parsing this file that it has external depencencies (ie, a Panorama XML File might reference some Panorama JS or Panorama CSS Files.  
+The RERL (Resource Extenral Reference List) Block is used to inform whatever is parsing this file that it has external depencencies (ie, a Panorama XML File might reference some Panorama JS or Panorama CSS Files).
+
 This block comes in three parts:
 * Header
 * Manifest
