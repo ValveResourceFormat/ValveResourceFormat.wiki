@@ -1,5 +1,5 @@
-##REDI
-###Resource Edit Info
+# Resource Edit Info
+
 This block contains **10** Sub-Blocks in it, and they are:
 
 1. Input Dependancies
@@ -13,7 +13,7 @@ This block contains **10** Sub-Blocks in it, and they are:
 9. Extra Float Data,
 0. Extra String Data.
 
-####REDI Header
+## REDI Header
 This is repeated for each Sub-Block
  
 |Name|Datatype|Description|
@@ -23,7 +23,7 @@ This is repeated for each Sub-Block
 |Count|UInt32|The amount of Sub-Blocks of this type.
 
 
-####Input Dependancies
+## Input Dependancies
 |Name|Datatype|Description|
 |----|--------|-----------|
 |Reference Point `A`|------|The point that the offset is relative to.|
@@ -33,7 +33,7 @@ This is repeated for each Sub-Block
 |m_nFileCRC|UInt32|(?)|
 |m_nFlags|UInt32|(?)|
 
-####Additional Input Dependancies
+## Additional Input Dependancies
 Yes this is actually the same as Input Dependancies
 
 |Name|Datatype|Description|
@@ -45,7 +45,7 @@ Yes this is actually the same as Input Dependancies
 |m_nFileCRC|UInt32|(?)|
 |m_nFlags|UInt32|(?)|
 
-####Argument Dependancies
+## Argument Dependancies
 Yes this is actually the same as Input Dependancies, just different names
 
 |Name|Datatype|Description|
@@ -57,7 +57,7 @@ Yes this is actually the same as Input Dependancies, just different names
 |m_nFingerprint|UInt32|(?)|
 |m_nFingerprintDefault|UInt32|(?)|
 
-####Special Dependancies
+## Special Dependancies
 Yes this is actually the same as Input Dependancies, just different names
 
 |Name|Datatype|Description|
@@ -69,10 +69,10 @@ Yes this is actually the same as Input Dependancies, just different names
 |m_nFingerprint|UInt32|(?)|
 |m_nUserData|UInt32|(?)|
 
-####Custom Dependencies
+## Custom Dependencies
 No idea, Valve haven't used it yet. Please contact us if you encounter it.
 
-####Additional Related Files
+## Additional Related Files
 |Name|Datatype|Description|
 |----|--------|-----------|
 |Reference Point `I`|------|The point that the offset is relative to.|
@@ -80,7 +80,7 @@ No idea, Valve haven't used it yet. Please contact us if you encounter it.
 |Reference Point `J`|------|The point that the offset is relative to.|
 |m_ContentSearchPath Offset|UInt32|Location of the UTF-8 Null Terminated String in the file relative to `J`|
 
-####Child Resource List
+## Child Resource List
 |Name|Datatype|Description|
 |----|--------|-----------|
 |m_nId|UInt64|(?)|
@@ -88,21 +88,21 @@ No idea, Valve haven't used it yet. Please contact us if you encounter it.
 |m_pResourceName Offset|UInt32|Location of the UTF-8 Null Terminated String in the file relative to `K`|
 |Unknown|4 Bytes|(?)|
 
-####Extra Int Data
+## Extra Int Data
 |Name|Datatype|Description|
 |----|--------|-----------|
 |Reference Point `L`|------|The point that the offset is relative to.|
 |m_Name Offset|UInt32|Location of the UTF-8 Null Terminated String in the file relative to `L`|
 |m_nInt|UInt32|The value of the extra int|
 
-####Extra Float Data
+## Extra Float Data
 |Name|Datatype|Description|
 |----|--------|-----------|
 |Reference Point `M`|------|The point that the offset is relative to.|
 |m_Name Offset|UInt32|Location of the UTF-8 Null Terminated String in the file relative to `M`|
 |m_flFloat|Float32|The value of the extra float|
 
-####Extra String Data
+## Extra String Data
 |Name|Datatype|Description|
 |----|--------|-----------|
 |Reference Point `N`|------|The point that the offset is relative to.|
