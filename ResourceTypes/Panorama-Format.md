@@ -13,3 +13,4 @@
 |Reference Point `A`|------|The point that the offset is relative to.|
 |Name Offset|UInt32|The location of Name to `A`|
 |Name|String|A Name for the panorama file???|
+|Unknown|4 bytes|Unknown (probably CRC)|

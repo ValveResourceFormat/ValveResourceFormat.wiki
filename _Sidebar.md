@@ -12,7 +12,7 @@
 * [[VBIB|VBIB Block]]
 
 **ResourceTypes**
-* [[Panorama|ResourceTypes Panorama]]
+* [[Panorama|Panorama Format]]
 
 ----
 
