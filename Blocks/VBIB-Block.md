@@ -15,7 +15,7 @@ Vertex Buffer and Index Buffer is a format...
 |Name|Datatype|Description|
 |----|--------|-----------|
 |DataCount|UInt32|The amount of verticies in the data.|
-|DataSize|The size of each vertex in the data. (Always 24 or 28?)|
+|DataSize|UInt32|The size of each vertex in the data. (Always 24 or 28?)|
 |Reference Point `C`|------|The point that the offset is relative to.|
 |AttributeOffset|UInt32|The location of `AttributeData` relative to `C`|
 |AttributeCount|UInt32|The amount of `AttributeData`'s|
