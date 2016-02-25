@@ -7,7 +7,8 @@ Note, for now this article will ignore the compression in BinaryKV3
 |Signature|4 Bytes|Must be `0x56, 0x4B, 0x56, 0x03` which is ascii VKV with a literal 3 at the end|
 |Encoding|16 Bytes|Only known encoding is `0x46, 0x1A, 0x79, 0x95, 0xBC, 0x95, 0x6C, 0x4F, 0xA7, 0x0B, 0x05, 0xBC, 0xA1, 0xB7, 0xDF, 0xD2`
 |Format|16 Bytes|Only known format is `0x7C, 0x16, 0x12, 0x74, 0xE9, 0x06, 0x98, 0x46, 0xAF, 0xF2, 0xE6, 0x3E, 0xB5, 0x90, 0x37, 0xE7`
-|Flags(?)|UInt32|Only known value in Flag is `0x80000000` which if true means it is **NOT** compressed.
+|FileSize|UInt24?|The decompressed file size of the data.
+|Flags(?)|UInt8|Only known value in Flag is `0x80` which if true means it is **NOT** compressed.
 
 The following data is subject to the compression algorithm
 <hr/>
@@ -21,6 +22,8 @@ From the least significant bit to the most significant bit (`2^0` bit first, `2^
 If it is 0, you read a byte.
 
 If it is 1, you perform a Lookup
+
+Either way, you then compare your buffer to `FileSize` to know if you need to stop.
 
 ##BinaryKV3 Compression Lookup
 Read a UInt16 and the 4 least significant bits are referred to `Size`. and the 12 most significant bits are referred to `Offset`.
