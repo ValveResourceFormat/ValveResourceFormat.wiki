@@ -27,7 +27,7 @@ Either way, you then compare your buffer to `FileSize` to know if you need to st
 
 ##BinaryKV3 Compression Lookup
 Read a UInt16 and the 4 least significant bits are referred to `Size`. and the 12 most significant bits are referred to `Offset`.
-When extracting the two fields from the UInt16, `Size` gets 1 added to it and `Offset` gets 3 added to it.
+When extracting the two fields from the UInt16, `Size` gets 3 added to it and `Offset` gets 1 added to it.
 
 You then go `Offset` backwards in the read data, and read `Size` bytes, stopping if it hits the end of the preread data.
 
