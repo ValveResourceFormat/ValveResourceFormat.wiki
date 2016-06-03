@@ -44,6 +44,7 @@ Or Move Forward to `F + Enum Offset` and begin reading the Enum DB
 |m_Indirection Count|UInt32|The number of entries in the Indirection DB.|
 |m_nTypeData|UInt32|(?)|
 |m_nType|UInt16|(?)|
+|(?)|UInt16|Unknown 2 bytes at the end|
 
 #### IndirectionEntry
 |Name|Datatype|Description|
