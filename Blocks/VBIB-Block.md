@@ -1,7 +1,7 @@
-#Vertex Buffer and Index Buffer (VBIB)
+# Vertex Buffer and Index Buffer (VBIB)
 Vertex Buffer and Index Buffer is a format...
 
-#VBIB Header
+## VBIB Header
 |Name|Datatype|Description|
 |----|--------|-----------|
 |Reference Point `A`|------|The point that the offset is relative to.|
@@ -11,7 +11,7 @@ Vertex Buffer and Index Buffer is a format...
 |IndexOffset|UInt32|The location of the `IndexHeader` relative to `B`|
 |IndexCount|UInt32|The amount of headers in the file (always 1?)|
 
-#Vertex Header
+## Vertex Header
 |Name|Datatype|Description|
 |----|--------|-----------|
 |DataCount|UInt32|The amount of verticies in the data.|
@@ -23,7 +23,7 @@ Vertex Buffer and Index Buffer is a format...
 |DataOffset|UInt32|The location of `VertexData` relative to `D`|
 |DataTotal|UInt32|The total size of all the VertexData combined.|
 
-#Index Header
+## Index Header
 |Name|Datatype|Description|
 |----|--------|-----------|
 |count|UInt32||
@@ -34,7 +34,7 @@ Vertex Buffer and Index Buffer is a format...
 |dataOffset|UInt32||
 |dataSize|UInt32||
 
-#VertexData
+## VertexData
 |Name|Datatype|Description|
 |----|--------|-----------|
 |X|float||
@@ -46,14 +46,14 @@ Vertex Buffer and Index Buffer is a format...
 |BoneID3|UInt8||
 |Extra|5 or 9 bytes|TODO: Figure out|
 
-#IndexData
+## IndexData
 |Name|Datatype|Description|
 |----|--------|-----------|
 |One|UInt16|Add 1 to its value??|
 |Two|UInt16|Add 1 to its value??|
 |Three|UInt16|Add 1 to its value??|
 
-#AttributeData
+## AttributeData
 Each entry is always 56 bytes (for some reason) and starts with a null terminated UTF8 String.
 
 And depending on what that string is, determines what data exists in the rest of the entry.
