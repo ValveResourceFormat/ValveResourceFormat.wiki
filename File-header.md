@@ -1,6 +1,6 @@
 Note: This documentation is made for header version: **12**
 
-##Header Format
+## Header Format
 |Name|Datatype|Description|
 |----|--------|-----------|
 |FileSize|UInt32|Length of the file (not always actually matching up with real file)|
@@ -10,7 +10,7 @@ Note: This documentation is made for header version: **12**
 |BlockOffset|UInt32|The offset of the BlockManifest relative to `A`|
 |BlockCount|UInt32|How many [Block Manifest Entries](#block-manifest-entry) are in this file|
 
-##Block Manifest Entry
+## Block Manifest Entry
 |Name|Datatype|Description|
 |----|--------|-----------|
 |BlockID|4 Byte String|The ID of the block type, The list of them is on the sidebar under Blocks|
