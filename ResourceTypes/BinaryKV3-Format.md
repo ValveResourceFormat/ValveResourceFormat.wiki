@@ -1,7 +1,7 @@
-#BinaryKV3
+# BinaryKV3
 Note, for now this article will ignore the compression in BinaryKV3
 
-#BinaryKV3 Header
+## BinaryKV3 Header
 |Name|Datatype|Description|
 |----|--------|-----------|
 |Signature|4 Bytes|Must be `0x56, 0x4B, 0x56, 0x03` which is ascii VKV with a literal 3 at the end|
@@ -12,7 +12,7 @@ Note, for now this article will ignore the compression in BinaryKV3
 
 The following data is subject to the compression algorithm
 <hr/>
-#BinaryKV3 Compression
+## BinaryKV3 Compression
 This is a cyclic algorithm, and it keeps going until you hit EOF.
 
 Read a UInt16, referred as BlockMask. And each bit represents if you perform a lookup or read new data.
@@ -25,13 +25,13 @@ If it is 1, you perform a Lookup
 
 Either way, you then compare your buffer to `FileSize` to know if you need to stop.
 
-##BinaryKV3 Compression Lookup
+### BinaryKV3 Compression Lookup
 Read a UInt16 and the 4 least significant bits are referred to `Size`. and the 12 most significant bits are referred to `Offset`.
 When extracting the two fields from the UInt16, `Size` gets 3 added to it and `Offset` gets 1 added to it.
 
 You then go `Offset` backwards in the read data, and read `Size` bytes, stopping if it hits the end of the preread data.
 
-#BinaryKV3 Data
+## BinaryKV3 Data
 |Name|Datatype|Description|
 |----|--------|-----------|
 |StringCount|UInt32|The amount of of Strings in `StringArray`|
@@ -39,29 +39,29 @@ You then go `Offset` backwards in the read data, and read `Size` bytes, stopping
 
 Now you read as if there is no key and do the following algorithm:
 
-##BinaryKV3 Algorithm
+### BinaryKV3 Algorithm
 |Name|Datatype|Description|
 |----|--------|-----------|
 |Name|Int32|This is the index for `StringArray[]` and is the key name. This field is omitted in first iteration, and when in arrays
 |DataType|UInt8|This specifies the datatype to read as the value. If the highest bit is set (`0x80`) treat as a FlaggedValue and trim that bit.
 |FlagInfo|UInt8|Only present if DataType had the flag bit set. Specifies what Flag the value has. `1` is Resource. `2` is DeferredResource.
 
-#Datatype Values
-## DataType NULL (0x01)
+## Datatype Values
+### DataType NULL (0x01)
 Value is `null`.
-## DataType BOOLEAN (0x02)
+### DataType BOOLEAN (0x02)
 Read a UInt8, if value is `0`, treat as `false`, else treat as `true`.
-## DataType INTEGER (0x03)
+### DataType INTEGER (0x03)
 Read a UInt64.
-## DataType DOUBLE (0x05)
+### DataType DOUBLE (0x05)
 Read a Double.
-## DataType STRING (0x06)
+### DataType STRING (0x06)
 Read a Int32, treat as index for `StringArray[]`
-## DataType ARRAY (0x08)
+### DataType ARRAY (0x08)
 Read a (U)Int32, this is the length of the array.
 
 Then go through the [algorithm](#binarykv3-algorithm) that many times, omitting `Name` in the process, as they are entries in this array.
-## DataType OBJECT (0x09)
+### DataType OBJECT (0x09)
 Read a (U)Int32, this is the number of entries in the object.
 
 Then go through the [algorithm](#binarykv3-algorithm) that many times, as they are all properties of this object.
