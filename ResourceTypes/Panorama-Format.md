@@ -1,4 +1,4 @@
-#Panorama
+## Panorama
 |Name|Datatype|Description|
 |----|--------|-----------|
 |CRC|UInt32|The CRC of the data|
@@ -6,7 +6,7 @@
 |NameArray|NameEntry[]|Iterate over `NameEntry` `NameCount` amount of times.
 |Data|String|The rest of the file is the Data (ie the xml / css / js)|
 
-##NameEntry
+### NameEntry
 |Name|Datatype|Description|
 |----|--------|-----------|
 |Reference Point `A`|------|The point that the offset is relative to.|
