@@ -11,7 +11,9 @@ Note, for now this article will ignore the compression in BinaryKV3
 |Flags(?)|UInt8|Only known value in Flag is `0x80` which if true means it is **NOT** compressed.
 
 The following data is subject to the compression algorithm
-<hr/>
+
+----
+
 ## BinaryKV3 Compression
 This is a cyclic algorithm, and it keeps going until you hit EOF.
 
