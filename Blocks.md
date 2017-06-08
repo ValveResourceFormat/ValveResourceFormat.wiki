@@ -1,4 +1,4 @@
-#Blocks
+# Blocks
 There are currently **5** Known block types.
 
 * [DATA - Resource Data](#data)
@@ -7,23 +7,23 @@ There are currently **5** Known block types.
 * [NTRO - Resource Introspect Manifest](#ntro)
 * [VBIB - No idea](#vbib)
 
-##DATA
-###Resource Data
+## DATA
+### Resource Data
 This is some text
 
-##REDI
-###Resource Edit Info
+## REDI
+### Resource Edit Info
 This is some text
 
-##RERL
-###Resource External Reference List
+## RERL
+### Resource External Reference List
 The RERL (Resource Extenral Reference List) Block is used to inform whatever is parsing this file that it has external depencencies (ie, a Panorama XML File might reference some Panorama JS or Panorama CSS Files.  
 This block comes in three parts:
 * Header
 * Manifest
 * Data
 
-####RERL Format
+#### RERL Format
 |Name|Datatype|Description|
 |----|--------|-----------|
 |Reference Point `A`|------|The point that the offset is relative to.|
@@ -32,20 +32,20 @@ This block comes in three parts:
 
 You then Read `DepCount` amount of RERL Manifest Entry
 
-####RERL Manifest Entry
+#### RERL Manifest Entry
 |Name|Datatype|Description|
 |----|--------|-----------|
 |ID|UInt64|The ID of the RERL entry|
 |Offset|UInt64|Location of the UTF-8 Null Terminated String in the file relative to here|
 
-####RERL Entry
+#### RERL Entry
 |Name|Datatype|Description|
 |----|--------|-----------|
 |Name|UTF-8|The name of the external dependancy|
 
-##NTRO
-###Resource Introspect Manifest
-####Header
+## NTRO
+### Resource Introspect Manifest
+#### Header
 |Name|Datatype|Description|
 |----|--------|-----------|
 |Introspect Version|UInt32|The version of this introspect|
@@ -58,7 +58,7 @@ You then Read `DepCount` amount of RERL Manifest Entry
 
 You would then Move forward to the position of `A + Struct Offset` and begin reading ResourceDiskStruct...  
 Or Move Forward to `F + Enum Offset` and begin reading the Enum DB
-#####ResourceDiskStruct
+##### ResourceDiskStruct
 |Name|Datatype|Description|
 |----|--------|-----------|
 |Introspect Version|UInt32|The version of this introspect|
@@ -75,7 +75,8 @@ Or Move Forward to `F + Enum Offset` and begin reading the Enum DB
 |Fields Count|UInt32|The amount of fields we are expected to find in that DB|
 |Struct Flags|UInt8|(?)|
 |Unknown|3 Bytes|(?)|
-#####Struct Fields Entry
+
+##### Struct Fields Entry
 |Name|Datatype|Description|
 |----|--------|-----------|
 |Reference Point `D`|------|The point that the offset is relative to.|
@@ -87,15 +88,17 @@ Or Move Forward to `F + Enum Offset` and begin reading the Enum DB
 |Indirection Count|UInt32|The number of entries in the Indirection DB.|
 |TypeData|UInt32|(?)|
 |Type|UInt16|(?)|
-#####IndirectionEntry
+
+##### IndirectionEntry
 |Name|Datatype|Description|
 |----|--------|-----------|
 |Entry|UInt8|(?)|
-####Enums Format
+
+#### Enums Format
 |Name|Datatype|Description|
 |----|--------|-----------|
 
-#####Enums DB
+##### Enums DB
 |Name|Datatype|Description|
 |----|--------|-----------|
 |Introspect Version|UInt32|The version of this introspect|
@@ -107,12 +110,13 @@ Or Move Forward to `F + Enum Offset` and begin reading the Enum DB
 |Reference Point `H`|------|The point that the offset is relative to.|
 |Fields Offset|UInt32|Where the Enum Fields DB is for this struct relative to `H` is.|
 |Fields Count|UInt32|The amount of fields we are expected to find in that DB|
-#####Enum Fields Entry
+
+##### Enum Fields Entry
 |Name|Datatype|Description|
 |----|--------|-----------|
 |Reference Point `I`|------|The point that the offset is relative to.|
 |Field Name Offset|UInt32|The location relative to `I` where the UTF-8 Null Terminated String of the Name of this Enum field is.|
 |Field Value|UInt32|The value of this field in the Enum|
 
-##VBIB
+## VBIB
 This is some text
