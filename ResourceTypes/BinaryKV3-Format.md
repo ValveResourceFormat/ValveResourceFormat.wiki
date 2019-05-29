@@ -51,19 +51,61 @@ Now you read as if there is no key and do the following algorithm:
 ## Datatype Values
 ### DataType NULL (0x01)
 Value is `null`.
+
 ### DataType BOOLEAN (0x02)
 Read a UInt8, if value is `0`, treat as `false`, else treat as `true`.
-### DataType INTEGER (0x03)
+
+### DataType INT64 (0x03)
+Read a Int64.
+
+### DataType UINT64 (0x04)
 Read a UInt64.
+
 ### DataType DOUBLE (0x05)
 Read a Double.
+
 ### DataType STRING (0x06)
 Read a Int32, treat as index for `StringArray[]`
+
+### DataType BINARY_BLOB (0x07)
+Read a Int32, then read that many bytes as `byte[]`
+
 ### DataType ARRAY (0x08)
-Read a (U)Int32, this is the length of the array.
+Read a Int32, this is the length of the array.
 
 Then go through the [algorithm](#binarykv3-algorithm) that many times, omitting `Name` in the process, as they are entries in this array.
+
 ### DataType OBJECT (0x09)
-Read a (U)Int32, this is the number of entries in the object.
+Read a Int32, this is the number of entries in the object.
+
+### DataType ARRAY_TYPED (0x0A)
+Read a Int32, this is the length of the array.
+Then read a Byte DataType as described above, this is the type of all values in the array.
+
+Now read DataType value that many times.
+
+### DataType INT32 (0x0B)
+Read a Int32.
+
+### DataType UINT32 (0x0C)
+Read a UInt32.
+
+### DataType (0x0D)
+Value is Boolean `true`
+
+### DataType (0x0E)
+Value is Boolean `false`
+
+### DataType (0x0F)
+Value is Int64 `0`
+
+### DataType (0x10)
+Value is Int64 `1`
+
+### DataType (0x11)
+Value is Double `0.0`
+
+### DataType (0x12)
+Value is Double `1.0`
 
 Then go through the [algorithm](#binarykv3-algorithm) that many times, as they are all properties of this object.
