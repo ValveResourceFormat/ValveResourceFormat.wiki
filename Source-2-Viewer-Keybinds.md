@@ -1,4 +1,4 @@
-### General
+## General
 
 | Key | Action |
 | --- | ------ |
@@ -9,28 +9,37 @@
 | <kbd>Ctrl-E</kbd> | Close all tabs to the right of the current one |
 | <kbd>Ctrl-R</kbd> or <kbd>F5</kbd> | Reload current tab |
 
-### Package viewer
+## Package viewer
 
 - Hold `Shift` when clicking "Copy file path" to get a full path like `vpk:C:/pak01_dir.vpk:file.txt`
 
-### Map/model viewer
+## Map/model viewer
 
+### Camera
 | Key | Action |
 | --- | ------ |
-| <kbd>F11</kbd> | Enter/exit fullscreen |
 | Hold <kbd>LMB</kbd> | Rotate the camera |
 | <kbd>ShiftLeft+LMB</kbd> | Pan the camera |
 | <kbd>AltLeft+LMB</kbd> | Move camera forward or backwards |
 | <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>  | Move the camera |
 | <kbd>Q</kbd> | Move the camera up |
 | <kbd>Z</kbd> | Move the camera down |
+
+### Objects
+| Key | Action |
+| --- | ------ |
 | Click <kbd>LMB</kbd> | Pick an object |
 | <kbd>Ctrl+LMB</kbd> | Toggle object selection |
 | Double click <kbd>LMB</kbd> | Open entity info dialog |
 | Double click <kbd>Ctrl+LMB</kbd> | Open object in a new tab |
+
+### Other
+| Key | Action |
+| --- | ------ |
+| <kbd>F11</kbd> | Enter/exit fullscreen |
 | <kbd>Ctrl-C</kbd> | Copy viewport screenshot to clipboard |
 
-### Texture viewer
+## Texture viewer
 
 | Key | Action |
 | --- | ------ |
