@@ -8,7 +8,6 @@
 * [[REDI|REDI Block]]
 * [[RERL|RERL Block]]
 * [[NTRO|NTRO Block]]
-* [[DATA|DATA Block]]
 * [[VBIB|VBIB Block]]
 
 **ResourceTypes**
@@ -18,7 +17,7 @@
 * [[BinaryKV3|BinaryKV3 Format]]
 
 **Others**
-* [[VPK|VPK File Format]]
+* [[Keybinds|Source 2 Viewer Keybinds]]
 
 ----
 
