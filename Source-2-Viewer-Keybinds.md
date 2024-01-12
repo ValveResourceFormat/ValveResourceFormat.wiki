@@ -27,7 +27,7 @@
 | Click <kbd>LMB</kbd> | Pick an object |
 | <kbd>Ctrl+LMB</kbd> | Toggle object selection |
 | Double click <kbd>LMB</kbd> | Open entity info dialog |
-| Double click <kbd>Ctrl+LMB</kbd | Open object in a new tab |
+| Double click <kbd>Ctrl+LMB</kbd> | Open object in a new tab |
 | <kbd>Ctrl-C</kbd> | Copy viewport screenshot to clipboard |
 
 ### Texture viewer
