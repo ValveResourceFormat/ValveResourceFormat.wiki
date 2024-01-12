@@ -43,7 +43,11 @@
 
 | Key | Action |
 | --- | ------ |
-| <kbd>F11</kbd> | Enter/exit fullscreen |
+| Hold <kbd>LMB</kbd> | Move around the picture |
+| Arrow keys | Move around the picture |
 | <kbd>Ctrl-0</kbd> | Reset zoom |
+| <kbd>Ctrl</kbd> and <kbd>+</kbd> | Zoom in |
+| <kbd>Ctrl</kbd> and <kbd>-</kbd> | Zoom out |
 | <kbd>Ctrl-C</kbd> | Copy current texture to clipboard |
 | <kbd>Ctrl-S</kbd> | Save current texture to disk |
+| <kbd>F11</kbd> | Enter/exit fullscreen |
