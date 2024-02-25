@@ -24,6 +24,7 @@
 | <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>  | Move the camera |
 | <kbd>Q</kbd> | Move the camera up |
 | <kbd>Z</kbd> | Move the camera down |
+| Hold <kbd>Ctrl</kbd> and <kbd>LMB</kbd> | Move the light position (in model viewer) |
 
 ### Objects
 | Key | Action |
