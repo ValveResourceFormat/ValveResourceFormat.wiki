@@ -25,4 +25,8 @@ Note: This documentation is made for header version: **12**
 
 ----
 
+Source 2 Viewer keeps its settings in `%LocalAppData%/Source2Viewer/settings.vdf`.
+
+----
+
 Code licensed under [MIT](https://github.com/SteamDatabase/ValveResourceFormat/blob/master/LICENSE), documentation under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
