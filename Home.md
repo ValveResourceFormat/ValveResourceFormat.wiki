@@ -4,7 +4,6 @@ Note: This documentation is made for header version: **12**
 
 **Valve Resource Format**
 
-* [[Resource types]]
 * [[File header]]
 
 **Blocks**
