@@ -1,1 +1,1 @@
-[View keybinds in the readme here.](https://github.com/ValveResourceFormat/ValveResourceFormat?tab=readme-ov-file#gui-keybinds)
+As of v18, the keybinds are displayed on bottom of the app.
